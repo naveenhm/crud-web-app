@@ -1,0 +1,26 @@
+{
+  "name": "crud-web-app",
+  "version": "1.0.0",
+  "description": "A simple CRUD web application using Node.js, PostgreSQL, and vanilla JavaScript.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "pg": "^8.7.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.15"
+  },
+  "keywords": [
+    "CRUD",
+    "Node.js",
+    "PostgreSQL",
+    "JavaScript"
+  ],
+  "author": "",
+  "license": "ISC"
+}
